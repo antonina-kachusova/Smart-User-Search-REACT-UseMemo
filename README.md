@@ -53,7 +53,7 @@ All of these inputs can match the same user.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/smart-user-search.git
+git clone https://github.com/antonina-kachusova/Smart-User-Search-REACT-UseMemo.git
 cd smart-user-search
 ```
 
