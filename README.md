@@ -54,7 +54,7 @@ All of these inputs can match the same user.
 
 ```bash
 git clone https://github.com/antonina-kachusova/Smart-User-Search-REACT-UseMemo.git
-cd smart-user-search
+cd Smart-User-Search-REACT-UseMemo
 ```
 
 ### 2. Install dependencies
