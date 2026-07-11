@@ -1,4 +1,6 @@
 # Smart User Search
+## Live Demo
+[View Live Site](https://smart-user-search-react-use-memo.vercel.app/)
 
 A simple React application for searching users from a local data list. The app filters users by name and ID, ignores spaces during search, highlights matching characters, and displays a message when no users are found.
 
